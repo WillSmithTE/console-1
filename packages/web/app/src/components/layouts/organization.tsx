@@ -151,6 +151,7 @@ export function OrganizationLayout({
                 )}
                 <TabsTrigger variant="menu" value={Page.Settings} asChild>
                   <Link
+                    data-link-settings
                     to="/$organizationSlug/view/settings"
                     params={{ organizationSlug: currentOrganization.slug }}
                   >
